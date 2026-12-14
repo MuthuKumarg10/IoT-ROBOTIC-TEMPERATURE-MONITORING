@@ -111,10 +111,7 @@ The original firmware source code was not included in the supplied report. See [
 
 Team project, B.E. Biomedical Engineering, Dr. N.G.P. Institute of Technology, Coimbatore (Anna University), June 2025:
 
-- Aswin S
-- Guru Prasath K
 - Muthu Kumar G
-- Niranjan A
 
 ## License
 
